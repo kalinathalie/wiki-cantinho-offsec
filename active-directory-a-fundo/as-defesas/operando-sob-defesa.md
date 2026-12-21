@@ -337,6 +337,24 @@ C:\Users\Public\injetor.exe 127.0.0.1 8080 loader.bin
 
 O passo 3 presume o `loader.bin` publicado no seu servidor web e o redirecionamento de porta já criado no alvo; por isso o endereço é `127.0.0.1`. O uso típico é com uma ferramenta de dump de memória, vista no capítulo [15](../o-metodo-do-atacante/extracao-de-credenciais.md).
 
+### Até onde esta seção vai, e onde aprender o resto
+
+O que esta seção mostra é o **primeiro degrau**: pegar uma ferramenta pronta e mudar aquilo que as assinaturas procuram. Ele resolve boa parte dos casos, mas não é o único, e vale saber que existem mais dois.
+
+| Degrau | O que se faz | O que exige |
+|---|---|---|
+| **1. Ofuscar o que existe** | Renomear, cifrar textos e empacotar uma ferramenta pública, como nesta seção | Saber compilar um projeto e usar as ferramentas de ofuscação |
+| **2. Alterar o comportamento** | Trocar a forma como a ferramenta chama o sistema (D/Invoke, syscalls indiretas), para passar pelos hooks do EDR | Ler e modificar código em C# ou C |
+| **3. Escrever a sua** | Criar o próprio carregador ou injetor, que nenhuma assinatura conhece | Programação de sistemas no Windows |
+
+Esta trilha fica no primeiro e só mostra que os outros existem, porque o assunto dela é o Active Directory. Para subir os degraus, estes são os caminhos mais conhecidos:
+
+- **Para a base, gastando pouco:** o módulo [Host Evasions](https://tryhackme.com/module/host-evasions), do TryHackMe, e o [Introduction to Windows Evasion Techniques](https://academy.hackthebox.com/course/preview/introduction-to-windows-evasion-techniques), do HTB Academy.
+- **Para o segundo degrau:** o [PEN-300](https://www.offsec.com/courses/pen-300/), da OffSec (certificação OSEP), que ensina a escrever carregadores e injetores em C# e a passar por antivírus, AMSI e controle de aplicação; o [Evasion Lab](https://www.alteredsecurity.com/evasionlab), da Altered Security (certificação CETP), dedicado à evasão de EDR; e o [Red Team Ops II](https://www.zeropointsecurity.co.uk/course/red-team-ops-ii), da Zero-Point Security, voltado a operar contra defesas avançadas.
+- **Para o terceiro:** a [Maldev Academy](https://maldevacademy.com/), que ensina desenvolvimento de malware do zero, em módulos.
+
+Nenhum deles é pré-requisito para o resto da trilha. São o próximo passo para quando você perceber, na prática, que a ferramenta ofuscada deixou de passar.
+
 ## Scripts: achando a linha que denuncia
 
 Para scripts PowerShell, o processo é o mesmo, com ferramentas próprias: descobrir **qual trecho** dispara a detecção e alterar só ele.
