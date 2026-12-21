@@ -2,7 +2,7 @@
 
 ## <mark style="color:purple;">Linux Essentials:</mark>
 
-{% embed url="https://www.linuxtips.io/course/linux-essentials" %}
+{% embed url="https://linuxtips.io/treinamento/linux-essentials/" %}
 
 ## <mark style="color:purple;">Ganesh ICMC:</mark>
 

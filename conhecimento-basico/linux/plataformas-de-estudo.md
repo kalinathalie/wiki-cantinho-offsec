@@ -6,7 +6,7 @@
 
 ## <mark style="color:purple;">Linux Journey</mark>
 
-{% embed url="https://linuxjourney.com/" %}
+{% embed url="https://labex.io/linuxjourney" %}
 
 ## <mark style="color:purple;">SadServers</mark>
 

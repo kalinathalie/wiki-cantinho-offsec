@@ -1,5 +1,5 @@
 ---
-description: Aqui, você encontrará cursos online disponíveis gratuitamente no youtube.
+description: Aqui, você encontrará cursos online gratuitos, a maioria disponível no YouTube.
 ---
 
 # Cursos
@@ -14,7 +14,7 @@ description: Aqui, você encontrará cursos online disponíveis gratuitamente no
 
 <summary><strong>Curso em Vídeo</strong></summary>
 
-O curso é ministrado pelo professor Guanabra e dividido em três módulos, disponível em aulas que alternam entre teoria e exercícios. Clique no título "módulo" desejado para a página redirecionar para a playlist no youtube.
+O curso é ministrado pelo professor Guanabara e dividido em três módulos, disponível em aulas que alternam entre teoria e exercícios. Clique no título "módulo" desejado para a página redirecionar para a playlist no youtube.
 
 #### [<mark style="color:green;">Módulo 01:</mark>](https://www.youtube.com/watch?v=S9uPNppGsGo\&list=PLHz\_AreHm4dlKP6QQCekuIPky1CiwmdI6)
 
@@ -34,7 +34,7 @@ Neste módulo, as aulas abordam sobre os conceitos de tuplas, listas, dicionári
 
 ## <mark style="color:purple;">C:</mark>
 
-**Roadmap:** [https://roadmap.sh/cpp](https://roadmap.sh/cpp)
+**Roadmap (de C++, para quem quiser seguir depois do C):** [https://roadmap.sh/cpp](https://roadmap.sh/cpp)
 
 <details>
 

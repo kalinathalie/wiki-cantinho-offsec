@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 940" width="1024" height="940" role="img" aria-label="Roadmap Cantinho da Infosec">
+<style>text{font-family:Poppins,"Segoe UI","Helvetica Neue",Arial,sans-serif}.t{font-size:62px;font-weight:800;fill:#9A9BC9}.h{font-size:20px;font-weight:600;fill:#3F3D56}.i{font-size:16.5px;fill:#4A4860}</style>
+<rect width="1024" height="940" fill="#E9DFF4"/>
+<path d="M310.9 0A540 540 0 0 1 310.9 940" fill="none" stroke="#8E97C6" stroke-width="2.2"/>
+<text class="t" x="62" y="418">Roadmap</text><text class="t" x="62" y="490">Cantinho</text><text class="t" x="62" y="562">da Infosec</text>
+<rect x="488.7" y="24.0" width="400" height="132" rx="18" fill="#CFC6E8"/>
+<text class="h" x="508.7" y="58.0">Conhecimento Básico</text>
+<circle cx="518.7" cy="78.5" r="2.8" fill="#4A4860"/><text class="i" x="530.7" y="84.0">Sistemas Operacionais (Linux)</text>
+<circle cx="518.7" cy="102.5" r="2.8" fill="#4A4860"/><text class="i" x="530.7" y="108.0">Programação (C/C++, Python, Shell Script)</text>
+<circle cx="518.7" cy="126.5" r="2.8" fill="#4A4860"/><text class="i" x="530.7" y="132.0">Redes (Protocolos)</text>
+<circle cx="428.7" cy="90" r="36" fill="#CFC6E8" stroke="#8E97C6" stroke-width="2.2"/>
+<g fill="none" stroke="#4A90D9" stroke-width="2.4"><circle cx="428.667" cy="90" r="17" fill="#8EC5F5"/><ellipse cx="428.667" cy="90" rx="7.5" ry="17"/><path d="M411.667 90h34M413.667 82h30M413.667 98h30"/></g>
+<rect x="598.2" y="172.0" width="330" height="156" rx="18" fill="#CFC6E8"/>
+<text class="h" x="618.2" y="206.0">Metodologia do Pentest</text>
+<circle cx="628.2" cy="226.5" r="2.8" fill="#4A4860"/><text class="i" x="640.2" y="232.0">Reconhecimento e Fuzzing</text>
+<circle cx="628.2" cy="250.5" r="2.8" fill="#4A4860"/><text class="i" x="640.2" y="256.0">Exploração e pós-exploração</text>
+<circle cx="628.2" cy="274.5" r="2.8" fill="#4A4860"/><text class="i" x="640.2" y="280.0">Senhas e Criptografia</text>
+<circle cx="628.2" cy="298.5" r="2.8" fill="#4A4860"/><text class="i" x="640.2" y="304.0">Relatório</text>
+<circle cx="538.2" cy="250" r="36" fill="#CFC6E8" stroke="#8E97C6" stroke-width="2.2"/>
+<circle cx="534.153" cy="246" r="12.5" fill="#8EC5F5" stroke="#3B4A6B" stroke-width="3.2"/><path d="M544.153 256l11 11" stroke="#3B4A6B" stroke-width="5" stroke-linecap="round"/>
+<rect x="641.7" y="344.0" width="320" height="132" rx="18" fill="#CFC6E8"/>
+<text class="h" x="661.7" y="378.0">Pentestes Comuns</text>
+<circle cx="671.7" cy="398.5" r="2.8" fill="#4A4860"/><text class="i" x="683.7" y="404.0">Web (Vulnerabilidades)</text>
+<circle cx="671.7" cy="422.5" r="2.8" fill="#4A4860"/><text class="i" x="683.7" y="428.0">Network</text>
+<circle cx="671.7" cy="446.5" r="2.8" fill="#4A4860"/><text class="i" x="683.7" y="452.0">Windows &amp; Active Directory</text>
+<circle cx="581.7" cy="410" r="36" fill="#CFC6E8" stroke="#8E97C6" stroke-width="2.2"/>
+<rect x="566.656" y="396" width="30" height="20" rx="2.5" fill="#8EC5F5" stroke="#3B4A6B" stroke-width="2.4"/><path d="M560.656 421h42" stroke="#3B4A6B" stroke-width="4" stroke-linecap="round"/>
+<rect x="638.3" y="501.0" width="250" height="108" rx="18" fill="#CFC6E8"/>
+<text class="h" x="658.3" y="535.0">Pentest Mobile</text>
+<circle cx="668.3" cy="555.5" r="2.8" fill="#4A4860"/><text class="i" x="680.3" y="561.0">Pentest Android</text>
+<circle cx="668.3" cy="579.5" r="2.8" fill="#4A4860"/><text class="i" x="680.3" y="585.0">Pentest iOS</text>
+<circle cx="578.3" cy="555" r="36" fill="#CFC6E8" stroke="#8E97C6" stroke-width="2.2"/>
+<rect x="568.268" y="538" width="20" height="34" rx="4" fill="#3B4A6B"/><rect x="571.268" y="542" width="14" height="23" rx="1.5" fill="#8EC5F5"/><circle cx="578.268" cy="568.5" r="1.6" fill="#8EC5F5"/>
+<rect x="598.2" y="636.0" width="270" height="108" rx="18" fill="#CFC6E8"/>
+<text class="h" x="618.2" y="670.0">Outros Tópicos</text>
+<circle cx="628.2" cy="690.5" r="2.8" fill="#4A4860"/><text class="i" x="640.2" y="696.0">Engenharia Reversa</text>
+<circle cx="628.2" cy="714.5" r="2.8" fill="#4A4860"/><text class="i" x="640.2" y="720.0">Soft Skills</text>
+<circle cx="538.2" cy="690" r="36" fill="#CFC6E8" stroke="#8E97C6" stroke-width="2.2"/>
+<g fill="#8EC5F5"><circle cx="545.153" cy="681" r="6.5"/><path d="M534.153 700a11 11 0 0 1 22 0z"/></g><g fill="#3B4A6B"><circle cx="532.153" cy="686" r="7"/><path d="M520.153 706a12 12 0 0 1 24 0z"/></g>
+<rect x="503.0" y="793.0" width="330" height="84" rx="18" fill="#CFC6E8"/>
+<text class="h" x="523.0" y="827.0">Aprofundamento (opcional)</text>
+<circle cx="533.0" cy="847.5" r="2.8" fill="#4A4860"/><text class="i" x="545.0" y="853.0">Active Directory a fundo</text>
+<circle cx="443.0" cy="835" r="36" fill="#CFC6E8" stroke="#8E97C6" stroke-width="2.2"/>
+<path d="M442.964 816l15 6v11c0 10-7 16-15 19c-8-3-15-9-15-19v-11z" fill="#8EC5F5" stroke="#3B4A6B" stroke-width="2.4" stroke-linejoin="round"/><circle cx="442.964" cy="832" r="4" fill="#3B4A6B"/><path d="M442.964 835v8" stroke="#3B4A6B" stroke-width="3" stroke-linecap="round"/>
+</svg>
